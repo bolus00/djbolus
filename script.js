@@ -2,50 +2,49 @@ document.querySelector('#year').textContent = new Date().getFullYear();
 
 const heroVideo = document.querySelector('.hero-video');
 const soundToggle = document.querySelector('.hero-sound');
-let soundEnabled = false;
+const motionToggle = document.querySelector('.hero-motion');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-function updateSoundControl() {
-  soundToggle.classList.toggle('muted', !soundEnabled);
-  soundToggle.querySelector('span').textContent = soundEnabled ? 'SOUND ON' : 'SOUND OFF';
-  soundToggle.setAttribute('aria-label', soundEnabled ? 'Mute background audio' : 'Turn background audio on');
+function updateControls() {
+  const soundEnabled = !heroVideo.muted;
+  soundToggle.querySelector('span').textContent = soundEnabled ? 'Sound on' : 'Sound off';
+  soundToggle.setAttribute('aria-pressed', String(soundEnabled));
+  soundToggle.setAttribute('aria-label', soundEnabled ? 'Mute performance audio' : 'Turn performance audio on');
+  motionToggle.textContent = heroVideo.paused ? 'Play video' : 'Pause video';
+  motionToggle.setAttribute('aria-pressed', String(!heroVideo.paused));
+  motionToggle.setAttribute('aria-label', heroVideo.paused ? 'Play performance video' : 'Pause performance video');
 }
 
+heroVideo.muted = true;
 heroVideo.volume = .8;
-heroVideo.play().catch(() => {});
-updateSoundControl();
+if (!reducedMotion.matches) {
+  heroVideo.play().catch(() => {});
+}
+heroVideo.addEventListener('play', updateControls);
+heroVideo.addEventListener('pause', updateControls);
+heroVideo.addEventListener('volumechange', updateControls);
+updateControls();
 
-soundToggle.addEventListener('click', async () => {
-  if (!soundEnabled) {
-    heroVideo.removeAttribute('muted');
-    heroVideo.defaultMuted = false;
-    heroVideo.muted = false;
-    heroVideo.volume = 1;
-    try {
-      await heroVideo.play();
-      soundEnabled = true;
-    } catch {
-      heroVideo.muted = true;
-      soundEnabled = false;
-    }
+motionToggle.addEventListener('click', async () => {
+  if (heroVideo.paused) {
+    await heroVideo.play().catch(() => {});
   } else {
-    heroVideo.muted = true;
-    soundEnabled = false;
+    heroVideo.pause();
   }
-  updateSoundControl();
+  updateControls();
 });
 
-if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const orbit = document.querySelector('.orbit-two');
-  let frame = false;
-  const update = () => {
-    const progress = Math.min(1, scrollY / Math.max(1, innerHeight));
-    orbit.style.transform = `translate(-50%, -50%) rotate(${progress * 85 - 18}deg)`;
-    frame = false;
-  };
-  addEventListener('scroll', () => {
-    if (!frame) { requestAnimationFrame(update); frame = true; }
-  }, { passive: true });
-}
+soundToggle.addEventListener('click', async () => {
+  heroVideo.muted = !heroVideo.muted;
+  if (!heroVideo.muted) {
+    try {
+      await heroVideo.play();
+    } catch {
+      heroVideo.muted = true;
+    }
+  }
+  updateControls();
+});
 
 const bookingForm = document.querySelector('#trillium-booking-form');
 bookingForm?.addEventListener('submit', async (event) => {

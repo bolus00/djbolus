@@ -11,94 +11,140 @@
   <meta property="og:description" content="DJ and electronic music producer. Hypnotic house and techno, original productions, and immersive sets. One half of K Space.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="experience.css?v=20261219-restored-title">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=editorial-1">
+  <link rel="stylesheet" href="experience.css?v=editorial-1">
 </head>
 <body>
-  <header class="nav">
-    <a class="mark" href="#top" aria-label="Trillium home"><span>T</span><i></i></a>
-    <nav><a href="#signal">Sound</a><a href="#kspace">K Space</a><a href="https://soundcloud.com/trilliumdj" target="_blank" rel="noopener">SoundCloud</a></nav>
-    <a class="nav-link" href="#booking">Book Trillium →</a>
+  <a class="skip-link" href="#top">Skip to content</a>
+  <header class="nav shell">
+    <a class="mark" href="#top" aria-label="Trillium home"><span class="mark-symbol" aria-hidden="true"></span> TRILLIUM</a>
+    <nav aria-label="Main navigation">
+      <a href="#music">Music</a>
+      <a href="#about">About</a>
+      <a href="#kspace">K Space</a>
+      <a href="#booking">Bookings</a>
+    </nav>
   </header>
-
   <main id="top">
-    <section class="hero">
-      <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/bolus-hands-poster.jpg" aria-label="Close-up video of Trillium performing on the decks">
-        <source src="assets/bolus-hands-loop.mp4" type="video/mp4">
-      </video>
-      <div class="starfield" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
-      <div class="hero-meta mono"><span>ELECTRONIC MUSIC / HOUSE / TECHNO</span><span>TRANSMISSION 001</span></div>
-      <div class="hero-title">
-        <p class="mono"><span class="live-dot"></span> DJ / PRODUCER</p>
-        <h1>TRILLIUM</h1>
-        <p class="hero-line">Hypnotic percussion.<br>Rhythmic gravity.</p>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-heading">
+        <p class="eyebrow">Electronic music / House / Techno</p>
+        <h1 id="hero-title">TRILLIUM</h1>
       </div>
-      <div class="coordinate mono">42.3601° N<br>71.0589° W</div>
-      <button class="hero-sound mono muted" type="button" aria-label="Turn background audio on"><i></i><span>SOUND OFF</span></button>
-      <a class="scroll" href="#signal"><span>ENTER THE SIGNAL</span><i></i></a>
+      <div class="hero-composition">
+        <div class="hero-art" aria-hidden="true">
+          <div class="print-shape"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="print-dot"></div>
+        </div>
+        <figure class="performance">
+          <video class="hero-video" muted loop playsinline preload="metadata" poster="assets/bolus-hands-poster.jpg" aria-label="Trillium performing on the decks">
+            <source src="assets/bolus-hands-loop.mp4" type="video/mp4">
+          </video>
+          <figcaption><span>Trillium / In the mix</span><div class="video-controls">
+            <button type="button" class="hero-motion" aria-label="Play performance video" aria-pressed="false">Play video</button>
+            <button type="button" class="hero-sound" aria-label="Turn performance audio on" aria-pressed="false"><span>Sound off</span></button>
+          </div></figcaption>
+        </figure>
+      </div>
+      <div class="hero-bottom">
+        <p>Hypnotic percussion.<br>Rhythmic gravity.</p>
+        <a class="arrow-link" href="#music">Explore the music <span aria-hidden="true">↓</span></a>
+      </div>
     </section>
 
-    <section class="manifesto" id="signal">
-      <div class="section-label mono">01 / THE SIGNAL</div>
-      <div class="manifesto-copy">
-        <p class="big-copy">Eclectic by nature.<br>Hypnotic by design.<br><em>Built for motion.</em></p>
-        <div class="columns">
-          <p>Trillium is a DJ and electronic music producer whose sound reflects decades immersed in electronic music. Drawing from the open-minded spirit of Ibiza’s Balearic tradition, his work moves between house and techno, combining hypnotic rhythms, deep basslines, and evolving melodic textures with an emphasis on groove, atmosphere, and subtle tension.</p>
-          <p>After first discovering Ibiza in 2000, Trillium spent several seasons immersed in the island’s club culture while making regular trips to London, Berlin, and Detroit’s Movement Festival. Those experiences shaped a musical perspective informed by some of electronic music’s most influential artists, clubs, and festivals.</p>
-          <p>As a producer, Trillium channels those influences into original compositions built around intricate percussion, driving low-end, and layered synthesizers. His productions balance rhythmic intensity with melodic depth, allowing musical ideas to develop gradually through shifting textures, evolving arrangements, and carefully controlled tension and release. Moving between groove-driven house and more atmospheric, melodic techno, his music draws on the dance floor while maintaining a distinctive sonic character.</p>
-          <p>Behind the decks, Trillium brings the same sensibility to his selections, blending house music, tribal rhythms, and techno into fluid, immersive sets. Favoring patient progression over obvious peaks, he builds momentum through subtle transitions, rhythmic interplay, and an instinctive understanding of the dance floor.</p>
-          <p>Whether producing original music or performing live, Trillium’s focus remains on creating electronic music that is hypnotic, immersive, and driven by the interplay of rhythm, melody, and atmosphere.</p>
+    <section class="section music shell" id="music">
+      <div class="section-heading"><h2>Music.</h2><p>Original productions</p></div>
+      <div class="release-gallery">
+        <article class="release-card">
+          <a class="release-cover" href="https://soundcloud.com/trilliumdj/you-dont-know-why" target="_blank" rel="noopener" aria-label="Listen to You Don&#39;t Know Why on SoundCloud"><img src="assets/releases/you-dont-know-why.jpg" alt="You Don&#39;t Know Why cover artwork" width="500" height="500" loading="lazy"></a>
+          <div class="release-info">
+            <h3>You Don&#39;t Know Why</h3>
+            <p class="release-meta">Melodic techno</p>
+            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/you-dont-know-why" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="release-card">
+          <a class="release-cover" href="https://soundcloud.com/trilliumdj/back-to-the-os" target="_blank" rel="noopener" aria-label="Listen to Factory Reset on SoundCloud"><img src="assets/releases/factory-reset.jpg" alt="Factory Reset cover artwork" width="500" height="500" loading="lazy"></a>
+          <div class="release-info">
+            <h3>Factory Reset</h3>
+            <p class="release-meta">Trillium, Pauly Cee</p>
+            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/back-to-the-os" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="release-card">
+          <a class="release-cover" href="https://soundcloud.com/trilliumdj/dont-let-me-go-1" target="_blank" rel="noopener" aria-label="Listen to Don&#39;t Let Me Go on SoundCloud"><img src="assets/releases/dont-let-me-go.jpg" alt="Don&#39;t Let Me Go cover artwork" width="500" height="500" loading="lazy"></a>
+          <div class="release-info">
+            <h3>Don&#39;t Let Me Go</h3>
+            <p class="release-meta">Trillium, Pauly Cee</p>
+            <p class="release-meta">Melodic house / Deep house</p>
+            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/dont-let-me-go-1" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="release-card">
+          <a class="release-cover" href="https://soundcloud.com/trilliumdj/dont-stop-my-flow" target="_blank" rel="noopener" aria-label="Listen to Don&#39;t Stop My Flow on SoundCloud"><img src="assets/releases/dont-stop-my-flow.jpg" alt="Don&#39;t Stop My Flow cover artwork" width="500" height="500" loading="lazy"></a>
+          <div class="release-info">
+            <h3>Don&#39;t Stop My Flow</h3>
+            <p class="release-meta">Trillium, Pauly Cee</p>
+            <p class="release-meta">Indie tech</p>
+            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/dont-stop-my-flow" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="release-card">
+          <a class="release-cover" href="https://soundcloud.com/trilliumdj/bolus-crosscurrent" target="_blank" rel="noopener" aria-label="Listen to Crosscurrent on SoundCloud"><img src="assets/releases/crosscurrent.jpg" alt="Crosscurrent cover artwork" width="500" height="500" loading="lazy"></a>
+          <div class="release-info">
+            <h3>Crosscurrent</h3>
+            <p class="release-meta">Techno</p>
+            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/bolus-crosscurrent" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
+            <a class="arrow-link" href="https://music.amazon.com/tracks/B0HSCP9YN7" target="_blank" rel="noopener">Amazon Music <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <a class="arrow-link catalog-link" href="https://soundcloud.com/trilliumdj/sets/original-productions" target="_blank" rel="noopener">All original productions <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="archive">
+      <div class="shell archive-layout">
+        <div class="archive-copy">
+          <h2>Mixes &amp;<br>live sets.</h2>
+          <p>Fluid, immersive selections across house, tribal rhythms and techno.</p>
+          <a class="arrow-link" href="https://soundcloud.com/trilliumdj/sets/dj-sets-live-mixes" target="_blank" rel="noopener">SoundCloud archive <span aria-hidden="true">↗</span></a>
+        </div>
+        <iframe title="Trillium music and mixes on SoundCloud" loading="lazy" width="100%" height="380" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?visual=false&amp;url=https%3A%2F%2Fsoundcloud.com%2Ftrilliumdj%2Fsets%2Fdj-sets-live-mixes&amp;show_artwork=true&amp;color=%23a34e37"></iframe>
+      </div>
+    </section>
+
+    <section class="section about shell" id="about">
+      <div class="section-heading" id="signal"><h2>About.</h2><p>Artist / Producer / DJ</p></div>
+      <div class="about-layout">
+        <figure class="portrait"><img src="assets/bolus-film-noir.jpg" alt="Trillium concentrating behind the decks" loading="lazy" width="2400" height="1600"></figure>
+        <div class="about-copy">
+          <p class="lede">A sound shaped by decades on the dance floor.</p>
+          <p>Trillium is a DJ and electronic music producer drawing on the open-minded spirit of Ibiza’s Balearic tradition. Since discovering the island in 2000, seasons immersed in its club culture and trips to London, Berlin and Detroit’s Movement Festival have shaped an eclectic musical perspective.</p>
+          <p>His original productions move between groove-driven house and atmospheric, melodic techno. Intricate percussion, deep basslines and layered synthesizers build rhythmic intensity through gradually evolving textures, subtle tension and careful release.</p>
+          <p>Behind the decks, he blends house, tribal rhythms and techno into fluid, immersive sets, favoring patient progression, rhythmic interplay and an instinctive connection with the dance floor.</p>
         </div>
       </div>
     </section>
 
-    <section class="listen">
-      <div class="profile-art"><img src="assets/bolus-soundcloud.jpg" alt="Trillium performing behind the decks"></div>
-      <div class="player-wrap">
-        <div class="section-label mono">02 / LISTEN</div>
-        <h2>LIVE FROM<br>THE ARCHIVE.</h2>
-        <iframe title="Trillium on SoundCloud" width="100%" height="380" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?visual=true&url=https%3A%2F%2Fsoundcloud.com%2Ftrilliumdj&show_artwork=true&color=%23d8a75c"></iframe>
-        <a class="text-link mono" href="https://soundcloud.com/trilliumdj" target="_blank" rel="noopener">EXPLORE ALL SETS ON SOUNDCLOUD <span>↗</span></a>
-      </div>
-    </section>
-
-    <section class="slider-film" aria-label="Trillium performing">
-      <img src="assets/bolus-film-noir.jpg" alt="Trillium performing behind the decks in atmospheric black and white">
-      <div class="slider-film-frame" aria-hidden="true"></div>
-    </section>
-
-    <section class="kspace" id="kspace">
-      <div class="k-grid" aria-hidden="true"></div>
-      <div class="section-label mono">03 / THE DUO</div>
-      <div class="k-lockup"><span>K</span><i></i><strong>SPACE</strong></div>
-      <div class="k-copy">
-        <p class="k-lead">Two selectors.<br>One shared orbit.</p>
-        <div class="k-description">
-          <p>Trillium and Pauly Cee are DJs and electronic music producers collaborating as K Space.</p>
-          <p>Trillium draws on decades immersed in electronic music, shaped by Ibiza’s Balearic culture and experiences in London, Berlin, and Detroit. His approach emphasizes hypnotic percussion, layered synthesizers, and patient musical progression. Pauly Cee brings a contemporary, vocal-driven sensibility, pairing recognizable hooks with driving basslines and fresh interpretations of familiar tracks.</p>
-          <a href="https://paulycee.com" target="_blank" rel="noopener">VISIT PAULY CEE <span>↗</span></a>
+    <section class="collaboration" id="kspace">
+      <div class="shell collaboration-layout">
+        <div class="k-art" aria-hidden="true"><div></div><div></div><div></div></div>
+        <div class="k-copy">
+          <p class="eyebrow">Collaboration</p>
+          <h2>K Space.</h2>
+          <p class="lede">Trillium &amp; Pauly Cee</p>
+          <p>Two DJs and electronic music producers collaborating as K Space. Trillium brings hypnotic percussion, layered synthesizers and patient musical progression. Pauly Cee brings a contemporary, vocal-driven sensibility, pairing recognizable hooks with driving basslines and fresh interpretations of familiar tracks.</p>
+          <a class="arrow-link" href="https://paulycee.com" target="_blank" rel="noopener">Visit Pauly Cee <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <div class="duo-strip mono"><span>TRILLIUM</span><i>×</i><span>PAULY CEE</span><i>→</i><span>K SPACE</span></div>
     </section>
 
-    <section class="spectrum">
-      <div class="section-label mono">04 / FREQUENCY RANGE</div>
-      <div class="spectrum-list">
-        <div><span class="mono">01</span><h3>ELECTRONIC MUSIC</h3><i></i></div>
-        <div><span class="mono">02</span><h3>HOUSE</h3><i></i></div>
-        <div><span class="mono">03</span><h3>TECHNO</h3><i></i></div>
-      </div>
-    </section>
-
-    <section class="contact" id="booking">
+    <section class="section booking shell" id="booking">
       <div class="booking-heading">
-        <p class="mono">05 / BOOKING</p>
-        <h2>BOOK<br><em>TRILLIUM.</em></h2>
-        <p>Tell us about the room, the date, and the atmosphere you want to create.</p>
+        <h2>Bookings.</h2>
+        <p class="lede">Bring Trillium to your dance floor.</p>
+        <p>Tell us about the room, the date and the atmosphere you want to create.</p>
       </div>
       <form class="booking-form" id="trillium-booking-form">
         <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -114,15 +160,11 @@
       </form>
     </section>
   </main>
-
-  <footer>
-    <a class="mark" href="#top" aria-label="Trillium home"><span>T</span><i></i></a>
-    <p class="mono">TRILLIUM / K SPACE</p>
-    <div class="social-links" aria-label="Trillium social profiles">
-      <a href="https://soundcloud.com/trilliumdj" target="_blank" rel="noopener" aria-label="Trillium on SoundCloud"><i class="fa-brands fa-soundcloud" aria-hidden="true"></i></a>
-    </div>
-    <p class="mono">© <span id="year"></span></p>
+  <footer class="shell footer">
+    <a class="mark" href="#top" aria-label="Trillium home"><span class="mark-symbol" aria-hidden="true"></span> TRILLIUM</a>
+    <a href="https://soundcloud.com/trilliumdj" target="_blank" rel="noopener">SoundCloud ↗</a>
+    <p>© <span id="year"></span> Trillium</p>
   </footer>
-  <script src="script.js?v=20261116-trillium"></script>
+  <script src="script.js?v=editorial-1"></script>
 </body>
 </html>
