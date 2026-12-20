@@ -1,8 +1,8 @@
 @media (min-width: 1700px) {
-  .hero h1 { font-size: 247px; }
+  .hero h1 { font-size: 185px; }
 }
 @media (max-width: 800px) {
-  .hero h1 { font-size: clamp(42px, 15.5vw, 125px); }
+  .hero h1 { font-size: clamp(32px, 11.625vw, 94px); }
   .hero-composition { grid-template-columns: 1fr 1.35fr; }
   .release-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-layout, .collaboration-layout, .archive-layout, .booking { grid-template-columns: 1fr; }
@@ -14,7 +14,7 @@
   .nav { flex-wrap: wrap; padding-block: 18px 10px; gap: 8px; }
   .nav nav { width: 100%; justify-content: space-between; gap: 10px; }
   .hero { padding-top: 40px; }
-  .hero h1 { font-size: 15.4vw; }
+  .hero h1 { font-size: 11.55vw; }
   .hero-composition { grid-template-columns: 1fr; }
   .hero-art { aspect-ratio: 1.65; }
   .print-shape { width: 47%; }
