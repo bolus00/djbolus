@@ -26,7 +26,9 @@ bookingForm.addEventListener('submit', async (event) => {
   const timeout = setTimeout(() => controller.abort(), 30000);
 
   try {
-    const response = await fetch('https://formsubmit.co/ajax/pauleyc@gmail.com', {
+    const endpoint = new URL(bookingForm.action);
+    endpoint.pathname = `/ajax${endpoint.pathname}`;
+    const response = await fetch(endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       signal: controller.signal,
@@ -39,8 +41,8 @@ bookingForm.addEventListener('submit', async (event) => {
         'event type': data.event || 'Not specified',
         details: data.details,
         _subject: `New Trillium booking inquiry — ${data.name}`,
-        _cc: 'chriscbolus@gmail.com',
-        _template: 'table',
+        _cc: data._cc,
+        _template: data._template,
         _honey: data._honey
       })
     });
