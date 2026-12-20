@@ -21,6 +21,8 @@
   .hero-bottom { align-items: start; flex-direction: column; }
   .release-gallery { grid-template-columns: 1fr; }
   .section-heading { align-items: start; flex-direction: column; gap: 8px; }
+  .portrait { width: 83%; margin: 10px auto; }
+  .portrait img { aspect-ratio: auto; height: auto; object-fit: contain; }
   .performance figcaption { flex-wrap: wrap; }
   .footer { flex-wrap: wrap; padding-block: 24px; }
 }
