@@ -109,4 +109,15 @@ h3 { font-size: clamp(24px, 3vw, 42px); }
 .booking-form button:hover { color: var(--paper); background: transparent; }
 .booking-form button:disabled { opacity: .6; cursor: wait; }
 .form-status { margin-top: 12px; min-height: 24px; font-size: 14px; }
+.form-status[data-state="sending"] { color: var(--muted); }
+.form-status[data-state="success"] { color: var(--paper); border-left: 2px solid #8EA58B; padding-left: 12px; }
+.form-status[data-state="error"] { color: var(--paper); border-left: 2px solid var(--accent); padding-left: 12px; }
+.booking-fallback { margin-top: 8px; font-size: 14px; }
+.booking-fallback a { text-decoration: underline; text-underline-offset: 4px; }
+.booking-button-icon { display: grid; place-items: center; width: 18px; height: 18px; }
+.booking-form button[aria-busy="true"] .booking-button-icon { font-size: 0; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: booking-spin .85s linear infinite; }
+@keyframes booking-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .booking-form button[aria-busy="true"] .booking-button-icon { animation: none; }
+}
 .footer { border-top: 1px solid var(--rule); display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 100px; font-size: 13px; }
