@@ -14,3 +14,17 @@ deeppauley.github.io. Remove conflicting parking/URL redirects, not email record
 SoundCloud links and the embedded player use https://soundcloud.com/trilliumdj.
 Resident Advisor links have been removed. Existing asset filenames are preserved. Booking stays FormSubmit,
 sent to pauleyc@gmail.com with chriscbolus@gmail.com CC.
+
+## Updating Original Productions
+
+On the editorial redesign branch, edit `releases.js` to update the music gallery.
+Each entry contains a title, artwork path, artist credits, record label, genre,
+and a list of individual streaming links. The order of entries controls the gallery order.
+
+- Save square cover artwork in `assets/releases/` and set the `artwork` path in the entry.
+- Copy an existing entry to add a new production. Replace the title, credits, artwork and links.
+- Use the exact track or release URL for each streaming service. Leave unknown label and genre values blank, and omit streaming services without a confirmed link.
+- Include only released tracks or public productions approved for the website. Keep unreleased material outside the public repository until approved.
+- Open `index.html` in a browser to preview the gallery. The page works locally without installing packages or starting a server.
+
+The five existing covers are publicly available SoundCloud artwork. They can be replaced with approved high-resolution files while keeping the existing filenames, or by updating the artwork paths.

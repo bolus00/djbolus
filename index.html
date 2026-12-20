@@ -12,8 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=editorial-1">
-  <link rel="stylesheet" href="experience.css?v=editorial-1">
+  <link rel="stylesheet" href="styles.css?v=editorial-2">
+  <link rel="stylesheet" href="experience.css?v=editorial-2">
 </head>
 <body>
   <a class="skip-link" href="#top">Skip to content</a>
@@ -54,52 +54,29 @@
     </section>
 
     <section class="section music shell" id="music">
-      <div class="section-heading"><h2>Music.</h2><p>Original productions</p></div>
-      <div class="release-gallery">
-        <article class="release-card">
-          <a class="release-cover" href="https://soundcloud.com/trilliumdj/you-dont-know-why" target="_blank" rel="noopener" aria-label="Listen to You Don&#39;t Know Why on SoundCloud"><img src="assets/releases/you-dont-know-why.jpg" alt="You Don&#39;t Know Why cover artwork" width="500" height="500" loading="lazy"></a>
-          <div class="release-info">
-            <h3>You Don&#39;t Know Why</h3>
-            <p class="release-meta">Melodic techno</p>
-            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/you-dont-know-why" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="release-card">
-          <a class="release-cover" href="https://soundcloud.com/trilliumdj/back-to-the-os" target="_blank" rel="noopener" aria-label="Listen to Factory Reset on SoundCloud"><img src="assets/releases/factory-reset.jpg" alt="Factory Reset cover artwork" width="500" height="500" loading="lazy"></a>
-          <div class="release-info">
-            <h3>Factory Reset</h3>
-            <p class="release-meta">Trillium, Pauly Cee</p>
-            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/back-to-the-os" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="release-card">
-          <a class="release-cover" href="https://soundcloud.com/trilliumdj/dont-let-me-go-1" target="_blank" rel="noopener" aria-label="Listen to Don&#39;t Let Me Go on SoundCloud"><img src="assets/releases/dont-let-me-go.jpg" alt="Don&#39;t Let Me Go cover artwork" width="500" height="500" loading="lazy"></a>
-          <div class="release-info">
-            <h3>Don&#39;t Let Me Go</h3>
-            <p class="release-meta">Trillium, Pauly Cee</p>
-            <p class="release-meta">Melodic house / Deep house</p>
-            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/dont-let-me-go-1" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="release-card">
-          <a class="release-cover" href="https://soundcloud.com/trilliumdj/dont-stop-my-flow" target="_blank" rel="noopener" aria-label="Listen to Don&#39;t Stop My Flow on SoundCloud"><img src="assets/releases/dont-stop-my-flow.jpg" alt="Don&#39;t Stop My Flow cover artwork" width="500" height="500" loading="lazy"></a>
-          <div class="release-info">
-            <h3>Don&#39;t Stop My Flow</h3>
-            <p class="release-meta">Trillium, Pauly Cee</p>
-            <p class="release-meta">Indie tech</p>
-            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/dont-stop-my-flow" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-        <article class="release-card">
-          <a class="release-cover" href="https://soundcloud.com/trilliumdj/bolus-crosscurrent" target="_blank" rel="noopener" aria-label="Listen to Crosscurrent on SoundCloud"><img src="assets/releases/crosscurrent.jpg" alt="Crosscurrent cover artwork" width="500" height="500" loading="lazy"></a>
-          <div class="release-info">
-            <h3>Crosscurrent</h3>
-            <p class="release-meta">Techno</p>
-            <a class="arrow-link" href="https://soundcloud.com/trilliumdj/bolus-crosscurrent" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
-            <a class="arrow-link" href="https://music.amazon.com/tracks/B0HSCP9YN7" target="_blank" rel="noopener">Amazon Music <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
+      <div class="section-heading music-heading">
+        <h2>Original productions.</h2>
+        <div class="profile-links" aria-label="Artist profiles">
+          <a class="arrow-link" href="https://open.spotify.com/artist/5u7XWSVAMkQXSFUlTdWNs2" target="_blank" rel="noopener">Spotify <span aria-hidden="true">↗</span></a>
+          <a class="arrow-link" href="https://soundcloud.com/trilliumdj" target="_blank" rel="noopener">SoundCloud <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
+      <div class="release-gallery" id="original-productions"></div>
+      <template id="release-card-template">
+        <article class="release-card">
+          <a class="release-cover" target="_blank" rel="noopener">
+            <img width="500" height="500" loading="lazy" decoding="async" alt="">
+          </a>
+          <div class="release-info">
+            <h3></h3>
+            <p class="release-meta release-artists" hidden></p>
+            <p class="release-meta release-label" hidden></p>
+            <p class="release-meta release-genre" hidden></p>
+            <div class="release-links"></div>
+          </div>
+        </article>
+      </template>
+      <noscript><p><a href="https://soundcloud.com/trilliumdj/sets/original-productions">Listen to original productions on SoundCloud.</a></p></noscript>
       <a class="arrow-link catalog-link" href="https://soundcloud.com/trilliumdj/sets/original-productions" target="_blank" rel="noopener">All original productions <span aria-hidden="true">↗</span></a>
     </section>
 
@@ -162,9 +139,10 @@
   </main>
   <footer class="shell footer">
     <a class="mark" href="#top" aria-label="Trillium home"><span class="mark-symbol" aria-hidden="true"></span> TRILLIUM</a>
-    <a href="https://soundcloud.com/trilliumdj" target="_blank" rel="noopener">SoundCloud ↗</a>
+    <div class="profile-links"><a href="https://open.spotify.com/artist/5u7XWSVAMkQXSFUlTdWNs2" target="_blank" rel="noopener">Spotify ↗</a><a href="https://soundcloud.com/trilliumdj" target="_blank" rel="noopener">SoundCloud ↗</a></div>
     <p>© <span id="year"></span> Trillium</p>
   </footer>
-  <script src="script.js?v=editorial-1"></script>
+  <script src="releases.js?v=editorial-2"></script>
+  <script src="script.js?v=editorial-2"></script>
 </body>
 </html>

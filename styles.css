@@ -64,6 +64,9 @@ h1, h2, h3 { margin: 0; font-weight: 500; line-height: 1; letter-spacing: -.055e
 .section { padding-block: clamp(64px, 9vw, 140px); scroll-margin-top: 15px; }
 .section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--rule); margin-bottom: 32px; }
 .section-heading p { font-size: 14px; color: var(--muted); }
+.music-heading { align-items: end; }
+.music-heading h2 { font-size: clamp(42px, 5.7vw, 86px); }
+.profile-links { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
 h2 { font-size: clamp(48px, 7vw, 104px); }
 h3 { font-size: clamp(24px, 3vw, 42px); }
 .release-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 20px; }
@@ -76,6 +79,8 @@ h3 { font-size: clamp(24px, 3vw, 42px); }
 .release-card h3 { font-size: 23px; letter-spacing: -.035em; }
 .release-card .release-meta { color: var(--muted); font-size: 13px; }
 .release-info .arrow-link { justify-self: start; }
+.release-links { display: flex; flex-wrap: wrap; gap: 5px 16px; }
+.release-links .arrow-link { gap: 8px; font-size: 13px; padding-block: 7px; }
 .catalog-link { margin-top: 32px; }
 .archive-copy p, .k-copy p, .booking-heading p { margin-block: 22px; max-width: 48ch; }
 .archive { background: var(--charcoal); color: var(--paper); padding-block: clamp(60px, 8vw, 110px); }
